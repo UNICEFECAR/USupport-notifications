@@ -2,6 +2,7 @@
   "notification_not_found_error": "Ծանուցումը չի գտնվել",
   "consultation_booking": "Նոր խորհրդատվությունը պատվիրված է",
   "consultation_booking_message": "Խորհրդատուի հետ {1} ձեր խորհրդատվությունը բարեհաջող վերապլանավորված է։",
+  "consultation_booking_wait_policy": "Մասնագետը կսպասի Ձեզ 15 րոպե։ Եթե չեք կարող միանալ, խնդրում ենք նախապես չեղարկել Ձեր ժամադրությունը։",
   "consultation_suggestion": "Նոր խորհրդատվության առաջարկ",
   "consultation_suggestion_message": "Դուք խորհրդատուից {1} ստացել եք նոր խորհրդատվության առաջարկ։",
   "consultation_cancellation": "Խորհրդատվությունը չեղարկված է",

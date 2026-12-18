@@ -2,6 +2,7 @@
   "notification_not_found_error": "Уведомление не найдено",
   "consultation_booking": "Забронирована новая консультация",
   "consultation_booking_message": "Ваша консультация с консультантом {1} была успешно запланирована",
+  "consultation_booking_wait_policy": "Специалист будет ждать вас 15 минут. Если вы не сможете присоединиться, пожалуйста, заранее отмените запись.",
   "consultation_suggestion": "Новое предложение консультации",
   "consultation_suggestion_message": "У Вас есть новое предложение консультации от консультанта {1}",
   "consultation_cancellation": "Консультация отменена",

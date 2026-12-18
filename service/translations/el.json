@@ -2,6 +2,7 @@
   "notification_not_found_error": "Δεν βρέθηκε ειδοποίηση",
   "consultation_booking": "Προγραμματίστηκε νέα συνεδρία",
   "consultation_booking_message": "Η συνεδρία σας με τον πάροχο {1} προγραμματίστηκε με επιτυχία.",
+  "consultation_booking_wait_policy": "Ο ειδικός θα σας περιμένει για 15 λεπτά. Εάν δεν μπορείτε να συμμετάσχετε, ακυρώστε το ραντεβού σας εκ των προτέρων.",
   "consultation_suggestion": "Πρόταση για νέα συνεδρία",
   "consultation_suggestion_message": "Έχετε μια πρόταση για νέα συνεδρία από τον πάροχο {1}",
   "consultation_cancellation": "Η συνεδρία ακυρώθηκε",

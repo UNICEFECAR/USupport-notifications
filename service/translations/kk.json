@@ -2,6 +2,7 @@
   "notification_not_found_error": "Хабарландыру табылмады",
   "consultation_booking": "Жаңа консультация жазылды",
   "consultation_booking_message": "{1} консультантпен консультацияңыз сәтті жоспарланған",
+  "consultation_booking_wait_policy": "Маман сізді 15 минут күтеді. Егер қосыла алмасаңыз, кездесуіңізді алдын ала болдырмаңыз.",
   "consultation_suggestion": "Жаңа консультация ұсынысы",
   "consultation_suggestion_message": "Сізде консультант {1} ұсынған жаңа консультация бар",
   "consultation_cancellation": "Консультация алынып тасталды",
