@@ -2,6 +2,7 @@
   "notification_not_found_error": "Notification not found",
   "consultation_booking": "New consultation booked",
   "consultation_booking_message": "Your consultation with provider {1} was scheduled successfully",
+  "consultation_booking_wait_policy": "The specialist will wait for you for 15 minutes. If you are unable to join, please cancel your appointment in advance.",
   "consultation_suggestion": "New consultation suggestion",
   "consultation_suggestion_message": "You have a new consultation suggestion from provider {1}",
   "consultation_cancellation": "Consultation cancelled",

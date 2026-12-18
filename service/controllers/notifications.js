@@ -94,6 +94,7 @@ export const updateNotificationIsRead = async ({
 
 export const raisePushNotification = async ({
   notificationType,
+  country,
   language,
   pushTokensArray,
   data,
@@ -105,6 +106,12 @@ export const raisePushNotification = async ({
       notificationMessage = t("consultation_booking_message", language, [
         data.providerName,
       ]);
+      if (country?.toUpperCase() === "AM") {
+        notificationMessage = `${notificationMessage} ${t(
+          "consultation_booking_wait_policy",
+          language,
+        )}`;
+      }
       break;
     case "consultation_suggestion":
       notificationTitle = t("consultation_suggestion", language);

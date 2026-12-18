@@ -116,7 +116,7 @@ export const scheduleJobs = () => {
         `${countryTime.minutes} ${countryTime.hour} * * *`,
         async () => {
           await remindMoodTrackerJob(alpha2);
-        }
+        },
       );
     }
   });

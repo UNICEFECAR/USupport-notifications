@@ -2,6 +2,7 @@
   "notification_not_found_error": "Notificarea nu a fost găsită",
   "consultation_booking": "Consultație nouă programată",
   "consultation_booking_message": "Consultația dvs. cu furnizorul {1} a fost programată",
+  "consultation_booking_wait_policy": "Specialistul vă va aștepta 15 minute. Dacă nu vă puteți alătura, vă rugăm să anulați programarea din timp.",
   "consultation_suggestion": "Propunere nouă de consultație",
   "consultation_suggestion_message": "Aveți o nouă propunere de consultație de la furnizorul {1}",
   "consultation_cancellation": "Consultație anulată",

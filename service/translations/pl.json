@@ -2,6 +2,7 @@
   "notification_not_found_error": "Nie znaleziono powiadomienia",
   "consultation_booking": "Zarezerwowano nową konsultację",
   "consultation_booking_message": "Konsultacja ze specjalistą/ką {1} została zaplanowana pomyślnie",
+  "consultation_booking_wait_policy": "Specjalista będzie czekać na Ciebie 15 minut. Jeśli nie możesz dołączyć, anuluj wizytę z wyprzedzeniem.",
   "consultation_suggestion": "Nowa sugestia konsultacji",
   "consultation_suggestion_message": "Masz nową sugestię konsultacji od specjalisty/ki {1}",
   "consultation_cancellation": "Konsultacja anulowana",
